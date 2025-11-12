@@ -1,0 +1,5 @@
+- [x] Update resources/css/app.css with modern theme variables and dark mode support
+- [x] Redesign resources/views/products/index.blade.php with modern, clean, minimalist UI
+- [x] Redesign resources/views/materials/index.blade.php with modern, clean, minimalist UI
+- [ ] Add navigation component for consistency between pages
+- [x] Test the updated UI for responsiveness and functionality
